@@ -1,7 +1,7 @@
 @echo off
 echo.
 echo  =============================================
-echo   Alex Mercer Portfolio - Setup ^& Start
+echo   Moiz Shahid Portfolio - Setup ^& Start
 echo  =============================================
 echo.
 
