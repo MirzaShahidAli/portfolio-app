@@ -21,7 +21,7 @@ async function connectDB() {
   }
 
   const uri =
-    process.env.MONGODB_URI || "mongodb://127.0.0.1:27017/portfolio_db";
+    process.env.MONGODB_URI || "mongodb+srv://mirzashahidaliofficial_db_user:LncsjnxyfV8ITTrt@cluster0.ht4ynxx.mongodb.net/";
   if (mongoose.connection.readyState !== 0) {
     await mongoose.disconnect();
   }
